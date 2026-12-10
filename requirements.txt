@@ -1,0 +1,27 @@
+# Python packages used by Thesis_v3_with_BERT.ipynb
+# Google Colab and Kaggle already include almost all of these.
+# Original run: PyTorch 2.11.0 + CUDA 13.0 on an NVIDIA T4 GPU.
+# Section 18.9 of the notebook writes an exact, version-pinned requirements.txt
+# to thesis_outputs/revision/reproducibility_package/ after a full run.
+
+# Deep learning
+torch>=2.0
+torchvision>=0.15
+transformers>=4.30        # BERT (Section 17)
+
+# Data and numerics
+numpy
+pandas
+scipy>=1.7
+scikit-learn>=1.0         # StratifiedGroupKFold (Section 18)
+statsmodels               # regressions in Section 18 (optional; skipped if missing)
+
+# Images and plots
+opencv-python
+Pillow
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+kagglehub                 # dataset download

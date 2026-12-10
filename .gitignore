@@ -1,0 +1,37 @@
+# ---- Notebook outputs (large: images, checkpoints, caches) ----
+thesis_outputs/
+thesis_results_export/
+thesis_results.zip
+reproducibility_package.zip
+
+# ---- Dataset (download with kagglehub instead) ----
+data/
+fashion-dataset/
+fashion-product-images-dataset/
+styles.csv
+images/
+
+# ---- Model weights ----
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+
+# ---- Jupyter / Python ----
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ---- Credentials (never commit) ----
+kaggle.json
+.env
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
