@@ -118,16 +118,4 @@ Original random split, seed 42, test set:
 The dataset is **not** included in this repository. It is downloaded automatically from Kaggle with `kagglehub`. Please follow the licence and terms of use shown on the [dataset page](https://www.kaggle.com/datasets/paramaggarwal/fashion-product-images-dataset).
 
 The code in this repository is released under the licence in [`LICENSE`](LICENSE).
-
-## Citation
-
-If you use this code, please cite the thesis:
-
-```bibtex
-@mastersthesis{yourname2026xai,
-  author = {Your Name},
-  title  = {Evaluating Visual Explainability in E-commerce Image Classification Using Explainable AI Techniques},
-  school = {Your University},
-  year   = {2026}
-}
 ```
